@@ -1,0 +1,9 @@
+# Core worker environment (job loop, storage, segmentation, subtitles, FFmpeg orchestration).
+# Heavy AI engines (Chatterbox, IndicF5, LatentSync, MuseTalk) run in their own virtualenvs
+# because their PyTorch versions conflict. See setup_engines.sh.
+supabase>=2.10
+requests>=2.31
+numpy>=1.26,<2.3
+opencv-python-headless>=4.9
+mediapipe>=0.10.14
+faster-whisper>=1.0.3
